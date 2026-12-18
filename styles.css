@@ -73,3 +73,5 @@ html.intro-drive-running{overflow:hidden;scroll-behavior:auto;overflow-anchor:no
 /* Opening photograph beneath the heading; a single engineering detail below. */
 .introduction-photo{margin-top:clamp(2rem,4vw,4rem)}
 .detail-gallery-single{grid-template-columns:minmax(0,1fr)}
+.project-about .works-cited{min-width:0;overflow-wrap:anywhere}
+.project-about .works-cited p{margin:0;padding-left:1.3rem;text-indent:-1.3rem}
